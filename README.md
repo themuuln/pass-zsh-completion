@@ -54,3 +54,7 @@ GPL-2.0-or-later. See [LICENSE](LICENSE).
 rm ~/.zsh-completions/_pass
 exec zsh
 ```
+
+## Requirements
+
+zsh 5.8 or newer.
