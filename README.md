@@ -47,3 +47,10 @@ hidden entry below it. Upstream only prunes `.git` and `.gpg-id`.
 ## License
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
+
+## Uninstall
+
+```zsh
+rm ~/.zsh-completions/_pass
+exec zsh
+```
