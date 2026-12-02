@@ -14,6 +14,8 @@ mkdir -p ~/.zsh-completions
 cp _pass ~/.zsh-completions/_pass
 ```
 
+The file must stay named `_pass`: zsh discovers completions by filename.
+
 In `~/.zshrc`, before `compinit`:
 
 ```zsh
